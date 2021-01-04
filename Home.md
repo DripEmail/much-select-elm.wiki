@@ -1,1 +1,1 @@
-Welcome to the much-select-elm wiki!
+Right now this is just a dumping ground for stuff that isn't related to any particular task but I want to save so I can move on to something else.
