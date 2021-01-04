@@ -1,0 +1,11 @@
+Here are links to related projects.
+
+# Selectize
+
+https://selectize.github.io/selectize.js/
+
+# Open IU
+
+https://open-ui.org/components/select.research
+
+https://open-ui.org/components/select
