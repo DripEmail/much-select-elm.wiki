@@ -1,0 +1,20 @@
+# Cutting a new release
+
+Eventually this should probably be automated but I should try to keep track of the steps.
+
+1. Create Branch
+1. Bump version number in `package.json`
+1. Build
+   ```npm run build```
+1. Build Site
+   ```npm run build-site```
+1. Run tests
+   ```npm test```
+1. Run linters
+   ```npm run lint```
+1. Commit everything
+1. Merge branch back to master
+1. Publish on npm
+   ```npm publish```
+1. Publish site
+   ```npm run deploy-site```
