@@ -9,3 +9,11 @@ https://selectize.github.io/selectize.js/
 https://open-ui.org/components/select.research
 
 https://open-ui.org/components/select
+
+# Choices
+
+https://github.com/jshjohnson/Choices
+
+# Select
+
+https://github.com/HubSpot/select
