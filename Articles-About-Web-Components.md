@@ -1,0 +1,1 @@
+https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/
