@@ -2,7 +2,11 @@
 
 Eventually this should probably be automated but I should try to keep track of the steps.
 
-1. Create Branch
+1. Look at `package.json` and figure out what the new version should be based on the current version.
+   ```
+   cat package.json | grep version
+   ```
+1. Create Branch of the form `release-X.Y.X`
 1. Bump version number in `package.json`
 1. Build
    ```npm run build```
