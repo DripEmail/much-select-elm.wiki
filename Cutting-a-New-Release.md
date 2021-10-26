@@ -13,8 +13,7 @@ Eventually this should probably be automated but I should try to keep track of t
 1. Build Site
    ```npm run build-site```
 1. Run tests
-   ```npm test```
-   ```npm run web-test-runner``` 
+   ```npm test; npm run web-test-runner;```
 1. Run linters
    ```npm run lint```
 1. Commit everything
