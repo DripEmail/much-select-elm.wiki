@@ -8,4 +8,4 @@ If you're running home brew it's easy to fix:
 brew install bash
 ```
 
-**TODO** `scripts/build.sh` should probably be rewritten in zsh.
+**TODO:** `scripts/build.sh` should probably be rewritten in zsh. Or... something else that more likely to be available "out of the box."
