@@ -9,3 +9,7 @@ brew install bash
 ```
 
 **TODO:** `scripts/build.sh` should probably be rewritten in zsh. Or... something else that more likely to be available "out of the box."
+
+# Chrome
+
+I think you need Chrome installed to run the web tests.
