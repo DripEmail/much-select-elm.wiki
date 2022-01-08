@@ -7,3 +7,5 @@ If you're running home brew it's easy to fix:
 ```
 brew install bash
 ```
+
+`scripts/build.sh` should probably be rewritten in zsh.
