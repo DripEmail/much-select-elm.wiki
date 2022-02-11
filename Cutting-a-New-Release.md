@@ -8,6 +8,8 @@ Eventually this should probably be automated but I should try to keep track of t
    ```
 1. Create Branch of the form `release-X.Y.X`
 1. Bump version number in `package.json`
+1. Update the `package.lock` version
+   ```npm install`
 1. Build
    ```npm run build```
 1. Build Site
