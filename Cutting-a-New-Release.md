@@ -27,13 +27,28 @@ Eventually this should probably be automated but I should try to keep track of t
    ```
 
 1. Run tests
-   ```npm test; npm run web-test-runner;```
+   
+   ```
+   npm test; npm run web-test-runner;
+   ```
+
 1. Run linters
-   ```npm run lint```
+
+   ```
+   npm run lint
+   ```
+
 1. Commit everything
 1. Merge branch back to master
 1. Create a github release, with some nice release notes.
 1. Publish on npm
-   ```npm publish```
+
+   ```
+   npm publish
+   ```
+
 1. Publish site
-   ```npm run deploy-site```
+   
+   ```
+   npm run deploy-site
+   ```
