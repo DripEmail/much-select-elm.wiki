@@ -32,6 +32,7 @@ Eventually this should probably be automated but I should try to keep track of t
    ```npm run lint```
 1. Commit everything
 1. Merge branch back to master
+1. Create a github release, with some nice release notes.
 1. Publish on npm
    ```npm publish```
 1. Publish site
