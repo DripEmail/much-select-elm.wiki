@@ -10,12 +10,22 @@ Eventually this should probably be automated but I should try to keep track of t
 1. Bump version number in `package.json`
 1. Update the `package.lock` version
 
-   ```npm install```
+   ```
+   npm install
+   ```
 
 1. Build
-   ```npm run build```
+   
+   ```
+   npm run build
+   ```
+
 1. Build Site
-   ```npm run build-site```
+   
+   ```
+   npm run build-site
+   ```
+
 1. Run tests
    ```npm test; npm run web-test-runner;```
 1. Run linters
