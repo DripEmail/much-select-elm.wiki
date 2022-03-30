@@ -41,6 +41,7 @@ Eventually this should probably be automated but I should try to keep track of t
 1. Commit everything
 1. Merge branch back to master
 1. Create a github release, with some nice release notes.
+   The tag should look like `vX.Y.Z` (with the `v` in front)
 1. Publish on npm
 
    ```
