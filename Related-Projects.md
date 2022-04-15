@@ -17,3 +17,7 @@ https://github.com/jshjohnson/Choices
 # Select
 
 https://github.com/HubSpot/select
+
+# React
+
+https://react-select.com/home
