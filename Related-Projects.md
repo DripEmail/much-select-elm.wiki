@@ -21,3 +21,7 @@ https://github.com/HubSpot/select
 # React
 
 https://react-select.com/home
+
+# PatternFly 4 multi select
+
+https://www.patternfly.org/v4/components/select
