@@ -46,6 +46,14 @@ Eventually this should probably be automated but I should try to keep track of t
 
 1. Publish on npm
 
+   You may need to login first.
+
+   ```
+   npm login
+   ```
+   
+   And then publish
+   
    ```
    npm publish
    ```
