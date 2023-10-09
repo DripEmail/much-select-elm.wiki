@@ -25,3 +25,9 @@ https://react-select.com/home
 # PatternFly 4 multi select
 
 https://www.patternfly.org/v4/components/select
+
+# `<selectlist>`
+
+There's a new standard HTML element on the horizon that looks very interesting.
+
+https://hidde.blog/custom-select-with-selectlist/
