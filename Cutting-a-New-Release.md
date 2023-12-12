@@ -61,7 +61,7 @@ Eventually this should probably be automated but I should try to keep track of t
    ```
 
 1. Publish site
-   The [site for much select](https://muchselect.dev) is hosted on @jachin's firebase account. You can ask him for permission to publish to it, or just skip this step.
+   The [site for much select](https://muchselect.dev) is hosted on [Jachin's](https://github.com/jachin) Firebase account. You can ask him for permission to publish to it, or just skip this step.
    ```
    npm run deploy-site
    ```
