@@ -44,6 +44,8 @@ Eventually this should probably be automated but I should try to keep track of t
    
    The tag should look like `vX.Y.Z` (with the `v` in front)
 
+   Until we get to 1.0 check the "pre release" checkbox.
+
 1. Publish on npm
 
    You may need to login first.
